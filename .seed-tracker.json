@@ -39,8 +39,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.7-print-float-with-3-decimals",
       "lastSolvedAt": "2026-12-22T17:00:52.291Z"
+    },
+    "Q0.19": {
+      "questionId": "Q0.19",
+      "title": "Print Single Percent Sign",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.19-print-single-percent-sign",
+      "lastSolvedAt": "2026-12-22T17:02:33.040Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-22T17:00:52.291Z"
+  "lastSynced": "2026-12-22T17:02:33.040Z"
 }
