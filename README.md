@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-5%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-6%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-4-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 5 solutions
+- **JAVA**: 6 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-22 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-22 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-22 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 | 2026-12-22 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
@@ -23,9 +24,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (5 Problems)</b></summary>
+<summary><b>Level 1 (6 Problems)</b></summary>
 
 - [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) `Beginner` · java
+- [Q0.11 — Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) `Beginner` · java
 - [Q0.12 — Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) `Beginner` · java
 - [Q0.19 — Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) `Beginner` · java
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · java
