@@ -143,8 +143,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
       "lastSolvedAt": "2026-12-23T16:48:49.798Z"
+    },
+    "Q0.24": {
+      "questionId": "Q0.24",
+      "title": "Maximum of Two Numbers using Ternary",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.24-maximum-of-two-numbers-using-ternary",
+      "lastSolvedAt": "2026-12-23T16:51:35.917Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T16:48:49.798Z"
+  "lastSynced": "2026-12-23T16:51:35.918Z"
 }
