@@ -130,8 +130,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
       "lastSolvedAt": "2026-12-23T16:43:35.665Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
+      "lastSolvedAt": "2026-12-23T16:48:49.798Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-23T16:43:35.665Z"
+  "lastSynced": "2026-12-23T16:48:49.798Z"
 }
