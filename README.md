@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-19%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-20%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-16-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 19 solutions
+- **JAVA**: 20 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-30 | [Q0.192 - Check Adam Number](./Problems/Level-2/Math/Q0.192-check-adam-number) | Level 2 | Math | `Beginner` | java | [View](./Problems/Level-2/Math/Q0.192-check-adam-number) |
 | 2026-12-30 | [Q0.212 - Count Zeros and Ones in Binary Array](./Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array) | Level 2 | Arrays | `Beginner` | java | [View](./Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array) |
 | 2026-12-29 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/Math/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/Math/Q0.174-find-maximum-digit-in-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.174-find-maximum-digit-in-a-number) |
@@ -61,8 +62,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 </details>
 
 <details open>
-<summary><b>Level 2 (1 Problem)</b></summary>
+<summary><b>Level 2 (2 Problems)</b></summary>
 
+- [Q0.192 — Check Adam Number](./Problems/Level-2/Math/Q0.192-check-adam-number) `Beginner` · java
 - [Q0.212 — Count Zeros and Ones in Binary Array](./Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array) `Beginner` · java
 
 </details>
