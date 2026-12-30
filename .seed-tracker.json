@@ -247,8 +247,21 @@
       ],
       "folderPath": "Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array",
       "lastSolvedAt": "2026-12-30T15:45:09.910Z"
+    },
+    "Q0.192": {
+      "questionId": "Q0.192",
+      "title": "Check Adam Number",
+      "level": 2,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-2/Math/Q0.192-check-adam-number",
+      "lastSolvedAt": "2026-12-30T15:47:25.647Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T15:45:09.910Z"
+  "lastSynced": "2026-12-30T15:47:25.649Z"
 }
