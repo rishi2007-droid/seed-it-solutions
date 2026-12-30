@@ -235,20 +235,20 @@
       "folderPath": "Problems/Level-1/Math/Q0.233-count-elements-greater-than-all-prior-elements",
       "lastSolvedAt": "2026-12-29T15:05:46.421Z"
     },
-    "Q0.192": {
-      "questionId": "Q0.192",
-      "title": "Check Adam Number",
+    "Q0.212": {
+      "questionId": "Q0.212",
+      "title": "Count Zeros and Ones in Binary Array",
       "level": 2,
-      "category": "Math",
+      "category": "Arrays",
       "difficulty": "Beginner",
       "language": "java",
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-2/Math/Q0.192-check-adam-number",
-      "lastSolvedAt": "2026-12-30T15:45:07.872Z"
+      "folderPath": "Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array",
+      "lastSolvedAt": "2026-12-30T15:45:09.910Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T15:45:07.873Z"
+  "lastSynced": "2026-12-30T15:45:09.910Z"
 }
