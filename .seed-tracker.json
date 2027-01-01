@@ -273,8 +273,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.43-student-pass-or-fail-status",
       "lastSolvedAt": "2027-01-01T17:35:52.488Z"
+    },
+    "Q0.50": {
+      "questionId": "Q0.50",
+      "title": "Print 1 to N Using Goto",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto",
+      "lastSolvedAt": "2027-01-01T17:39:53.835Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T17:35:52.488Z"
+  "lastSynced": "2027-01-01T17:39:53.835Z"
 }
