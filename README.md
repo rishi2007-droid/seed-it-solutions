@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-21%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-17-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-22%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-18-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 21 solutions
+- **JAVA**: 22 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.50 - Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) |
 | 2027-01-01 | [Q0.43 - Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) |
 | 2026-12-30 | [Q0.192 - Check Adam Number](./Problems/Level-2/Math/Q0.192-check-adam-number) | Level 2 | Math | `Beginner` | java | [View](./Problems/Level-2/Math/Q0.192-check-adam-number) |
 | 2026-12-30 | [Q0.212 - Count Zeros and Ones in Binary Array](./Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array) | Level 2 | Arrays | `Beginner` | java | [View](./Problems/Level-2/Arrays/Q0.212-count-zeros-and-ones-in-binary-array) |
@@ -39,7 +40,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (19 Problems)</b></summary>
+<summary><b>Level 1 (20 Problems)</b></summary>
 
 - [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) `Beginner` · java
 - [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · java
@@ -54,6 +55,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.33 — Check if Two Numbers are Equal](./Problems/Level-1/Math/Q0.33-check-if-two-numbers-are-equal) `Beginner` · java
 - [Q0.34 — Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) `Beginner` · java
 - [Q0.43 — Student Pass or Fail Status](./Problems/Level-1/Math/Q0.43-student-pass-or-fail-status) `Beginner` · java
+- [Q0.50 — Print 1 to N Using Goto](./Problems/Level-1/Math/Q0.50-print-1-to-n-using-goto) `Beginner` · java
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · java
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · java
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
