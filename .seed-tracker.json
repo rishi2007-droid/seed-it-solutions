@@ -260,8 +260,21 @@
       ],
       "folderPath": "Problems/Level-2/Math/Q0.192-check-adam-number",
       "lastSolvedAt": "2026-12-30T15:47:25.647Z"
+    },
+    "Q0.43": {
+      "questionId": "Q0.43",
+      "title": "Student Pass or Fail Status",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.43-student-pass-or-fail-status",
+      "lastSolvedAt": "2027-01-01T17:35:52.488Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-30T15:47:25.649Z"
+  "lastSynced": "2027-01-01T17:35:52.488Z"
 }
