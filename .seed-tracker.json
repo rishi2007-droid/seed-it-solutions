@@ -299,8 +299,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.51-check-odd-or-even-without-arithmetic-operators",
       "lastSolvedAt": "2027-01-01T17:43:07.644Z"
+    },
+    "Q0.52": {
+      "questionId": "Q0.52",
+      "title": "Print Numbers from 1 to N",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.52-print-numbers-from-1-to-n",
+      "lastSolvedAt": "2027-01-01T17:45:21.702Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-01T17:43:07.644Z"
+  "lastSynced": "2027-01-01T17:45:21.703Z"
 }
