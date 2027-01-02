@@ -364,8 +364,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.62-integer-division-without-division-operator",
       "lastSolvedAt": "2027-01-02T11:22:34.326Z"
+    },
+    "Q0.63": {
+      "questionId": "Q0.63",
+      "title": "Integer Multiplication Without Multiplication Operator",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator",
+      "lastSolvedAt": "2027-01-02T11:24:32.479Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T11:22:34.326Z"
+  "lastSynced": "2027-01-02T11:24:32.480Z"
 }
