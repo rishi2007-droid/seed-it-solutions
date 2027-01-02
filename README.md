@@ -4,16 +4,17 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-31%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-27-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-32%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-28-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **JAVA**: 31 solutions
+- **JAVA**: 32 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-02 | [Q0.68 - Sum of Proper Divisors](./Problems/Level-1/Math/Q0.68-sum-of-proper-divisors) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.68-sum-of-proper-divisors) |
 | 2027-01-02 | [Q0.66 - Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) |
 | 2027-01-02 | [Q0.64 - Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) |
 | 2027-01-02 | [Q0.63 - Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) |
@@ -38,12 +39,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-23 | [Q0.152 - Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.152-average-of-array-elements) |
 | 2026-12-23 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
 | 2026-12-23 | [Q0.148 - Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) |
-| 2026-12-22 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | java | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (29 Problems)</b></summary>
+<summary><b>Level 1 (30 Problems)</b></summary>
 
 - [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) `Beginner` · java
 - [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · java
@@ -68,6 +68,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.63 — Integer Multiplication Without Multiplication Operator](./Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator) `Beginner` · java
 - [Q0.64 — Sum of Even Numbers from 1 to N](./Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n) `Beginner` · java
 - [Q0.66 — Count Factors of a Number](./Problems/Level-1/Math/Q0.66-count-factors-of-a-number) `Beginner` · java
+- [Q0.68 — Sum of Proper Divisors](./Problems/Level-1/Math/Q0.68-sum-of-proper-divisors) `Beginner` · java
 - [Q0.76 — Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) `Easy` · java
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · java
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · java
