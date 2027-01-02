@@ -377,8 +377,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.63-integer-multiplication-without-multiplication-operator",
       "lastSolvedAt": "2027-01-02T11:24:32.479Z"
+    },
+    "Q0.64": {
+      "questionId": "Q0.64",
+      "title": "Sum of Even Numbers from 1 to N",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n",
+      "lastSolvedAt": "2027-01-02T11:27:45.837Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T11:24:32.480Z"
+  "lastSynced": "2027-01-02T11:27:45.837Z"
 }
