@@ -390,8 +390,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.64-sum-of-even-numbers-from-1-to-n",
       "lastSolvedAt": "2027-01-02T11:27:45.837Z"
+    },
+    "Q0.66": {
+      "questionId": "Q0.66",
+      "title": "Count Factors of a Number",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.66-count-factors-of-a-number",
+      "lastSolvedAt": "2027-01-02T11:35:04.657Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T11:27:45.837Z"
+  "lastSynced": "2027-01-02T11:35:04.657Z"
 }
