@@ -403,8 +403,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.66-count-factors-of-a-number",
       "lastSolvedAt": "2027-01-02T11:35:04.657Z"
+    },
+    "Q0.68": {
+      "questionId": "Q0.68",
+      "title": "Sum of Proper Divisors",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.68-sum-of-proper-divisors",
+      "lastSolvedAt": "2027-01-02T11:42:34.027Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T11:35:04.657Z"
+  "lastSynced": "2027-01-02T11:42:34.027Z"
 }
