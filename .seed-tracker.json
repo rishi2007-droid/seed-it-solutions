@@ -351,8 +351,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.60-multiplication-table",
       "lastSolvedAt": "2027-01-02T11:20:05.924Z"
+    },
+    "Q0.62": {
+      "questionId": "Q0.62",
+      "title": "Integer Division Without Division Operator",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.62-integer-division-without-division-operator",
+      "lastSolvedAt": "2027-01-02T11:22:34.326Z"
     }
   },
   "projects": [],
-  "lastSynced": "2027-01-02T11:20:05.924Z"
+  "lastSynced": "2027-01-02T11:22:34.326Z"
 }
